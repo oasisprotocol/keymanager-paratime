@@ -54,8 +54,8 @@ pub fn trust_root() -> TrustRoot {
     } else {
         // Mainnet.
         TrustRoot {
-            height: 30600000,
-            hash: "bd670d179248569b0010ec45f5e8f2ef22a221beebf39068f6377eba8e267555".into(),
+            height: 33200000,
+            hash: "e515866e597be61287f86f9fbcffbff950733dfce36efc913c15599c65ac70de".into(),
             runtime_id: "4000000000000000000000000000000000000000000000008c5ea5e49b4bc9ac".into(),
             chain_context: "bb3d748def55bdfb797a2ac53ee6ee141e54cd2ab2dc2375f4a0703a178e6e55"
                 .to_string(),

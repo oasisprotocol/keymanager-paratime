@@ -1417,7 +1417,7 @@ dependencies = [
 
 [[package]]
 name = "keymanager"
-version = "0.8.0-testnet"
+version = "0.8.0"
 dependencies = [
  "oasis-core-keymanager",
  "oasis-core-runtime",
